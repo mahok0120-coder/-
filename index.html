@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNKNOWN ARCHIVE</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b0b0e;
+  color: #dedee2;
+  font-family: Georgia, serif;
+}
+
+header {
+  background: #111116;
+  border-bottom: 1px solid #343039;
+  padding: 22px;
+  text-align: center;
+}
+
+.logo {
+  color: #e5dddd;
+  font-size: 25px;
+  letter-spacing: 5px;
+}
+
+.subtitle {
+  color: #91858b;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 9px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #151419;
+  border-bottom: 1px solid #343039;
+  padding: 10px;
+  gap: 5px;
+}
+
+nav button {
+  background: transparent;
+  border: none;
+  color: #aaa3aa;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+nav button.active,
+nav button:hover {
+  color: #c66b75;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 35px 22px;
+  min-height: 65vh;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+h1 {
+  color: #d5c6c9;
+  font-size: 27px;
+  letter-spacing: 3px;
+  border-bottom: 1px solid #65353e;
+  padding-bottom: 15px;
+}
+
+h2 {
+  color: #bd7b83;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+p {
+  color: #aaa5ac;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.card {
+  background: #151419;
+  border: 1px solid #302b32;
+  padding: 20px;
+  margin: 14px 0;
+  border-radius: 4px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.tag {
+  color: #c66b75;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin: 12px 0;
+  background: #151419;
+  border: 1px solid #45404a;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #69636c;
+  font-size: 10px;
+  letter-spacing: 2px;
+  border-top: 1px solid #343039;
+}
+
+button, input {
+  font-family: inherit;
+}
+
+@media(max-width: 600px) {
+  .logo {
+    font-size: 19px;
+    letter-spacing: 3px;
+  }
+
+  nav {
+    justify-content: flex-start;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+
+  nav button {
+    white-space: nowrap;
+  }
+
+  main {
+    padding: 25px 17px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">UNKNOWN ARCHIVE</div>
+  <div class="subtitle">OFFICIAL DATABASE & RECORDS</div>
+</header>
+
+<nav>
+  <button class="active" onclick="showPage('home',this)">HOME</button>
+  <button onclick="showPage('world',this)">WORLD</button>
+  <button onclick="showPage('characters',this)">CHARACTERS</button>
+  <button onclick="showPage('creatures',this)">CREATURES</button>
+  <button onclick="showPage('story',this)">STORY</button>
+  <button onclick="showPage('database',this)">DATABASE</button>
+  <button onclick="showPage('comics',this)">COMICS</button>
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+  <span class="tag">WELCOME TO THE ARCHIVE</span>
+  <h1>HOME</h1>
+  <p>
+    Welcome to the official archive.
+    Explore the world, its inhabitants,
+    mysterious creatures and forgotten records.
+  </p>
+
+  <div class="card">
+    <h2>ABOUT THIS ARCHIVE</h2>
+    <p>
+      A collection of information, stories,
+      characters and records from an unknown world.
+    </p>
+  </div>
+
+  <h2>LATEST UPDATES</h2>
+  <div class="card">
+    <span class="tag">SYSTEM</span>
+    <p>The archive has been established.</p>
+  </div>
+
+  <div class="card">
+    <span class="tag">COMING SOON</span>
+    <p>New records will be added soon.</p>
+  </div>
+</section>
+
+<section id="world" class="page">
+  <h1>WORLD</h1>
+  <p>Discover the world and its history.</p>
+  <div class="card">
+    <h2>WORLD HISTORY</h2>
+    <p>World history information will be added here.</p>
+  </div>
+  <div class="card">
+    <h2>LOCATIONS</h2>
+    <p>Explore important locations.</p>
+  </div>
+</section>
+
+<section id="characters" class="page">
+  <h1>CHARACTERS</h1>
+  <p>Character profiles and information.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">CHARACTER 001</span>
+      <h2>UNKNOWN</h2>
+      <p>Profile information coming soon.</p>
+    </div>
+    <div class="card">
+      <span class="tag">CHARACTER 002</span>
+      <h2>UNKNOWN</h2>
+      <p>Profile information coming soon.</p>
+    </div>
+  </div>
+</section>
+
+<section id="creatures" class="page">
+  <h1>CREATURES</h1>
+  <p>Records of unidentified entities.</p>
+  <div class="card">
+    <span class="tag">ENTITY 001</span>
+    <h2>UNIDENTIFIED</h2>
+    <p>Creature information coming soon.</p>
+  </div>
+</section>
+
+<section id="story" class="page">
+  <h1>STORY</h1>
+  <p>Story archives and walkthrough information.</p>
+  <div class="card">
+    <h2>CHAPTER 01</h2>
+    <p>Story information coming soon.</p>
+  </div>
+</section>
+
+<section id="database" class="page">
+  <h1>DATABASE</h1>
+  <p>Search through the archive records.</p>
+  <input type="text" placeholder="Search the database...">
+  <div class="card">
+    <h2>RECORDS</h2>
+    <p>Documents and terminology will be added here.</p>
+  </div>
+</section>
+
+<section id="comics" class="page">
+  <h1>COMICS</h1>
+  <p>Original comics and illustrated stories.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="tag">SERIES 001</span>
+      <h2>UNTITLED</h2>
+      <p>Original comic series.</p>
+      <p>Chapters: Coming soon</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  UNKNOWN ARCHIVE © 2026
+  <br><br>
+  ALL RECORDS RESERVED.
+</footer>
+
+<script>
+function showPage(id, button) {
+  document.querySelectorAll('.page').forEach(page => {
+    page.classList.remove('active');
+  });
+
+  document.getElementById(id).classList.add('active');
+
+  document.querySelectorAll('nav button').forEach(btn => {
+    btn.classList.remove('active');
+  });
+
+  button.classList.add('active');
+
+  window.scrollTo(0, 0);
+}
+</script>
+
+</body>
+</html>
